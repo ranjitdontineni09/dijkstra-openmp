@@ -1,0 +1,4 @@
+dijkstra_openmp
+graph_generator
+.DS_Store
+*.o
